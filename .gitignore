@@ -1,0 +1,23 @@
+# Anchor / Solana
+.anchor/
+target/
+test-ledger/
+.crates/
+
+# Node
+node_modules/
+*.log
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+
+# Secrets — never commit deployer keypairs
+*.json.key
+deployer-*.json
+**/keypairs/
+
+# Private maintainer notes — must NEVER be published.
+# Each challenge's private notes live under challenges/<slug>/.pob-private/
+**/.pob-private/

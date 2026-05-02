@@ -1,0 +1,12 @@
+# Establishes this challenge directory as its own pnpm workspace boundary.
+#
+# Without this file, pnpm walks up looking for a pnpm-workspace.yaml and finds
+# the platform repo's one four directories up — then hoists this challenge's
+# node_modules into the platform's tree. With it, pnpm stops here and installs
+# into ./node_modules as expected.
+#
+# `"."` declares the current directory itself as the (only) workspace member.
+# Each new challenge under engagements/proofofbug-challenges/challenges/ should
+# get its own copy of this file.
+packages:
+  - "."
